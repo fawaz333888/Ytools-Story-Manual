@@ -1,0 +1,12 @@
+# Ytools core (manual edition: no LLM, no TTS dependencies)
+ffmpeg-python>=0.2.0
+imageio-ffmpeg>=0.5.1
+pillow>=10.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+
+# Optional: progress bars / notebook helpers
+rich>=13.0.0
+
+# Optional: subtitle timing from audio (only needed when no .srt is uploaded)
+# pip install faster-whisper
